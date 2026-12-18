@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import {
   IMAGES,
   PRODUCTS,
@@ -311,6 +312,7 @@ export default function App() {
         initialMessage={whatsAppMessage || ''}
         onClose={() => setWhatsAppMessage(null)}
       />
+      <Analytics />
     </div>
   );
 }
