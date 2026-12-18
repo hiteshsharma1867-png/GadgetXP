@@ -1,39 +1,24 @@
 import { CategoryId, Product } from '../types/store';
 
-export const HERO_IMAGE_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCmtore11gM-WeWUXDJhzfCkMfhuYluWG4fja_6d5qSfs4m8NOvgwNL_E3KbR62lc4d4ETWvVsL1fiUJr4G71lifTfE6j7EPfjUcnKAwn8eGk4cqWicyTlktup7op0rmC8IwUMSROtLe3zFsyxUDAxvWZ2zb-db3KFO8X8EBUeBTMNnviQ1xqarlMUNO5BTUh1d061p4Wm28lXvE4pplW2LlNhx-TVdOKgrD0NJlrxEWvotHq2fn567XR7aiA';
-
+export const HERO_IMAGE_URL = '/images/s26_drone.jpg';
 export const IMAGES = {
-  s26: 'https://lh3.googleusercontent.com/aida/ALJJyrDSY-CBWVSDH27KZsz6ClMtQvEdtAHKAfhpmSsnelecMHWNfoRW-VWpy5KNCxdd6LDCnpxL1Mnmu5iTFgnNpMjsq2fCxkuNyf3JalNRqVdwcbOWgPhf8ucIjpLxVU7F2-mL3iNc6RTczmLl23T_aUlPT7_uOMGRSSCY5JMHAWY9VH4BfMalaNiEaSv0mGUD2qp6ew1Hb6owMTJEiY4mA0fz-EBnNaROfUqpT4UapnmAAfEcYA',
-  e88: 'https://lh3.googleusercontent.com/aida/ALJJyrDxBKwLLRARx2zm8mTMRL5ZEH3Oz_5qzdOf4bjSOR_7MjeI9l30vo-UscUbTqY5Asd8pJyZ_DDccpR6d6pXDu-27qOS1XkpJ6ATJQ0qGA8_tiGJet9yRGg91wAQHsIgw4WUQL9JGy9_wwOj8zETez09HM5J_UVenhMSWwrA_S7JafKanF3Wy30BilPFEiLkChf7M1x6sViIA3tj9Gysoklz6UYdDMjblFojAFTZTQoxh9oL3w',
-  gt3: 'https://lh3.googleusercontent.com/aida/ALJJyrDGOATTtFaGxPiwdXu2SOINlI9eJHUWVsCm5FW_1uFYcmRRH31BsYBLism8tmq3Kogv06zAyoYT-oq_OY0wy70sPh0pcdadP5K9qdmo9Pu1rKlTyYl8K5SMHY8_o7YP6rLMeONk9R8hla6UrzY-SQGd-q-QQTCdxFwJTkt1xtXwx18pnNpyi3inRkWCcejEmlwp56jiZQvw-e4nOEu8WaJWSn2HmGRzmYHdD0nO1ZfMhmKB',
-  whale:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDzMDt4F0nOztnM-H4Cpg8WdebKgTDxZwSuR8AuaACKUKyb4JtR3cQzewQOmdRvwFZn3XvRDv6fhRwWl_BZJmXL_GugNJFS53fDx1Pok_Z3AAQ9KzZNeWlK_8rNxoCbx7cU5rUeqQA0ZrsMUz1ic5h7-BzCdPAxsxjq8eIGtgfOmIhW2YJ0S2yXTtk0MOHqccGS8RqfeeW9zSCl6MC6-e1heLxebPOIohmx74xiiaGEaiOAimZi',
-  x9: 'https://lh3.googleusercontent.com/aida/ALJJyrCuCsGZgu6cBMk6zAawOU5pdaF66PyroKE2PsQdkoguwbw4VapsT2GyDhLu6BRIWi5XY71hvLG3WNH6DfcKA5fVjGj4zOzj5PwC3Y67IGbXnZcsDOzd2-jYgBTSNhbKqCDWFY0cPO5sJcZLTGCvHO-yGlpn4kGA5J_qZRlDGCgtaDnjPINVB3JE_lAHuCaag3AAeb2FSmbQdgbOWClNWRKpuT-yGdDFYsPXBnsRsWsqZiUK3Vw',
-  studyLamp:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCIuKfmgD9hJVkdceTqXR99CV8S_yt13_50-YfUC-KSf9hl3plpLaF7ziQvAn1v-KfSjSZJ-lmRspUCjOMUjcv_5ZY5MLEAv-By3zT1fHT2a2FiKS4a0PD4yAeZnG84k7ZWC9KKn35wE49jEeSdq1MjN8qG-ne1HaUIdAMTxzfN-PLmIalzyU0iwhPIiZnCZAiq4dYU7ZLEK9xugin11xXqdYOMZ5fj6R8P8LtY1yLXCC-Em0EJN1YDLQ',
-  starMaster:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBVrNteXq0ZrMFcO2kVb0W9XxZV9XF6BhRrKq88oyLUCTlZegBNNuGoJVFbCFlfa6meKDqdiqwLsYpIKNcXRp0L7O9TWB_MOSVYm1iKbxKCj4yvC1HVxV4QTR1YG82t5fIof1oUO8CJbhomV5eYmixOSET2Eq1aTeipqxrtzGfOLvrCFzTmBpn2FoFdN79Xh7rTTU0oobumZspq_PXTleRdrgKMdya6JhNnR4jLk5TOaZObFbOmAwtYg6dn',
-  cubeLamp:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCiiQbljAkJlTDzOXVgG2vrrEDaQgzV3LIjz-q4HdglV4n_NaDZ-E9PLBmr9bW285lYowJ-UHnxzzQ8YqUizQ1Ft0ZGyID1_Z9rsl_xDaFHuw1nBi747SXNV_IvxoGRglCpQFUJE7hLqTF60DxoDTlqCmjylVqz-7zaq8n6j_402q1DDLqINKONU2LDfKPDj2Ehsbx2J5O876GA6RjyIppJdqeXCu97BU-4rZYDc5uSiH3HaHQZGytoOjZd7g',
-  retroLamp:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDIepVeT7Iq0QYqujHqOt0mZ_4_7QkC4gyiL8bBT1u9Lw8ETLf6UZgURbvVC80UFdGAJ5Wu0jgOlM1Bpkfu9_yulKWzXn5vQS0Ke-OYUi3Fj0vUgTsp7hj0D0Msh9Kaolh0YLnOo3d8FlKPy6tZl6K-AmZcrAKhSoAhGfLf1gUREWLVu0jf23YkEbC9uEgizdvM9xRC1oDVRD48dITeGVnDi1V8hz2qOcmqfkDpyejbzvMFhELLEKXpTNh2',
-  laserLight:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC9ZQciNsDd8HujYN6MBzKFn0G7KTufTfGsuqPt9PhVuK_AEs4Wm2UdiPA0QLOxGDdsf_Gr7MxE_3I4ZnapQryzps4cRRxY5pddQuFDNYtsBPhmH9lwiZ_v9rtD9qbsA7mglEM14EvVt0zkBpDIOPZZ5GXLm4RGTlWHWmR59RpIS6YPglUfCE-gSUFnO3XxsHWgaIb5sHPGjZgFMk2HoslrLX_KenoVGT3_VX8xrNSChSwmOlYiJCpA-PS5Qw',
-  dinoLamp:
-    'https://lh3.googleusercontent.com/aida/ALJJyrD1CrOI5O489FLkJAplX69KoDaw9yzwd6U9vfqDN5CVFpmLsftqcnB3u7H8joUmSUq7wi9ot2H_gohCyMuMPFkx_G-W6JtWKZw5-9nFWr_llFCr0p477HrVRh2_IYObm22KMsCKggvhUduc8YlIHpyXxknuvSdCEZEgQ7_Mth9yg1-puLyPP-6w-C7za9FIfZtS1clJrTsdr9Wa-ujqrnQDrqB-SFtvz9UP3OoatCF_ZPBrePN3F57COr8',
-  tripod3110:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC7RaOYvjymNuwQrJF7O8ls3u_GILAdwCWs4S-c6H0nI5uPqhWyrNhM1UrLEk_PGpQF0DB-wlnfREGlhGpZc0sntMTHzMFKXt8M3_cKarRbb82Q4wAdiovNtDqLVlWd7m5XzF3HbpX7eKt-tR5hyL1VSSSuK54MhzMhPFVwzeBQuXD_RsvXkAVKWtHO_nd5_QniqiC98LLCgvWLOajixzt33jE_T7C412yqF7n7yaY-M4bLiulX',
-  carCharger:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCp9vlseYTR70IM_fmB5dg4yyIDwhvbLt-sA36zt6v1nyLslYjiM8sX-xiYfv42SFMkuVnFTJ3yiqkoNHq3-mxICj-QdjrOfkcv1Nj3SkILSUM4E3E3lVgctHYTeKkTs7uOs5Fd3yF0wLeNdo6yhYXyWEqDUiJrUqhuo7bBG299teIigixJw9vh-vgT50QdmLCMBmyWwOq991LkSOYAIon_ZcHT4amQ8HdVqK-krObPCbP1zLYttgQ5vQ',
-  ganCharger:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCMkDTgXi6rna9F2PPfflDsStEdbN8BpZYOLjX0haUjUcmDNca62kC0v0saXdO3MiyPtdC3yeM-cL6sEmsmkRG4UoRdnH0DAUBf_Bb0TeGumHjcDMJu2cFN7Vaa9AOWnvqyoINFgDiV0-JQOqE98XuhboNlsxdxYSgJwivkhIKbBpZkQi0l4-4t69ukB2X1QoYLbP-cSXfH-tp-Fe4DwaVxRFvWOSxvCSq6g4j2g8_JpWK8JObhhtgNFAaj',
-  phoneCase:
-    'https://lh3.googleusercontent.com/aida/ALJJyrB9brz0SGfv5SAuiVZIWmm1VgDZDFZ3rWNun-j21C-d7vCr-Pb6-H6Pl3wAh6-Yjs28KLK4twYVcqUtbhSkt9fnx142F3ZAj17TnDOJxR_kYTf3ocYJLU2UmfSrA2pOkb7ba9mBjIWgRtn5d0ey2bhIg7V0Tm-pgYGTOhM5ktz1gjSgnsM1SBGgz17s4VSspPlERfkCH1zDRI1pMwn2iNCtnmJ6iDr8XJ_QuDPTf_NiPlVVz3_khqPZ2g',
-  instantCam:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDfL7y0fv85ds5gRIMPzkSQ97qJhYhQD2wshCfX1R6I4Xf56zeQeBe7r-RVdzrB7vn8FuGgoAc4zjkzJP6BjLOSvAHdphSrHNgBKeBcteVw1aVOy74WAFEIsTMrddR0mCO073N1O6-VXrA7itwCUGfS4Bb-iTJJuoieMA674rjJapoMldE5xk1RBhDuW7t1BdLoT59xb2cRGrrBlqLlcAIqZMGKablfEvOujqfFpMQX8cxSQofYPjoWcQ',
-  flyingDoll:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDSe8uEa_KzCvkZMILyuK1TPPVvKOJhUFkakjlFjkHqWGkcGQGZsROEQYcYFiLprwR92vllcXdAuRaPDVRALkEfzOEhDDYpFx5t9y5EVNmc8RZiFGdbUYPtcCOX13JEovbHS6oDX1QIFwRquZPCqFFnLGM20tv_Ij5cTiYNoMC0UQHJHH__iohvxkepQzrIBjAFtrVmvm6weGLocPVqAqpLP3sjX-v4rROegaKT8JeM383xF7ru',
+  s26: '/images/s26_drone.jpg',
+  e88: '/images/e88_drone.jpg',
+  gt3: '/images/gt3_drone.jpg',
+  whale: '/images/whale_drone.jpg',
+  x9: '/images/x9_console.jpg',
+  studyLamp: '/images/study_led_lamp.jpg',
+  starMaster: '/images/star_master_lamp.jpg',
+  cubeLamp: '/images/dynamic_cube_lamp.jpg',
+  retroLamp: '/images/retro_metal_lamp.jpg',
+  laserLight: '/images/laser_stage_light.jpg',
+  dinoLamp: '/images/dino_smoke_lamp.jpg',
+  tripod3110: '/images/tripod_3110.jpg',
+  carCharger: '/images/bt_car_charger.jpg',
+  ganCharger: '/images/prod_gan_charger.jpg',
+  phoneCase: '/images/prod_phone_case.jpg',
+  instantCam: '/images/instant_camera.jpg',
+  flyingDoll: '/images/flying_doll.jpg',
 };
 
 export const FILTER_CATEGORIES: { id: CategoryId; label: string }[] = [
