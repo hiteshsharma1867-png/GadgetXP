@@ -122,6 +122,14 @@ export function Footer({
             >
               Instagram @gadgetxp_
             </a>
+            <a
+              href="https://share.google/8UMWowOWb3FDk3YO0"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brand-orange hover:underline"
+            >
+              YouTube Channel
+            </a>
           </div>
         </div>
       </div>
