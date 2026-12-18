@@ -28,22 +28,7 @@ const CART_STORAGE_KEY = 'gadgetxp_cart_inr';
 const ORDERS_STORAGE_KEY = 'gadgetxp_orders_inr';
 const PRICES_STORAGE_KEY = 'gadgetxp_custom_prices_inr';
 
-const DEFAULT_CART: CartItem[] = [
-  {
-    id: 's26-brushless-drone',
-    name: 'S26 Brushless Drone',
-    price: 1000,
-    qty: 1,
-    image: IMAGES.s26,
-  },
-  {
-    id: 'x9-handheld-console',
-    name: 'X9 Handheld Console',
-    price: 1000,
-    qty: 1,
-    image: IMAGES.x9,
-  },
-];
+const DEFAULT_CART: CartItem[] = [];
 
 function loadInitialCart(): CartItem[] {
   try {
