@@ -122,14 +122,7 @@ export function CatalogView({
           Showing {filteredProducts.length} product{filteredProducts.length === 1 ? '' : 's'}
         </span>
         <div className="flex items-center gap-4">
-          <button
-            type="button"
-            onClick={onOpenPriceEditor}
-            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-on-orange-tint hover:text-brand-orange transition-colors"
-          >
-            <Pencil className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>Edit prices</span>
-          </button>
+          
           <span className="text-xs sm:text-sm font-semibold text-light-on-surface">
             In Stock Ready
           </span>
