@@ -107,13 +107,7 @@ export function Footer({
             >
               Same-Day Mobile Repair
             </button>
-            <button
-              type="button"
-              onClick={onOpenPriceEditor}
-              className="hover:text-white transition-colors"
-            >
-              Edit Catalog Prices
-            </button>
+            
             <a
               href="https://www.instagram.com/gadgetxp_/"
               target="_blank"
