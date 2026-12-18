@@ -1,0 +1,403 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AeroMini 4K Drone — GadgetXP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7e5d6513b6c9fcbe===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-orange': '#FF6A00',
+        'on-brand-orange': '#111111',
+        'brand-black': '#111111',
+        'on-brand-black': '#FFFFFF',
+        'brand-white': '#FFFFFF',
+        'orange-tint': '#FFEDE6',
+        'on-orange-tint': '#571F00',
+        'orange-deep': '#C95200',
+        'on-orange-deep': '#060606',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#FF6A00',
+        'light-on-primary': '#111111',
+        'light-secondary': '#111111',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#111111',
+        'light-surface-container-low': '#FFFBFB',
+        'light-surface-container': '#F3F0EF',
+        'light-surface-container-high': '#E5E2E1',
+        'light-on-surface-variant': '#474646',
+        'light-outline': '#787776',
+        'light-outline-variant': '#C8C6C5',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alatsi"', 'sans-serif'],
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface-container text-light-on-surface font-body">
+  <div class="max-w-[390px] mx-auto min-h-screen bg-light-surface flex flex-col relative border-x border-light-outline-variant">
+
+    <!-- Contextual Detail Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="../product-catalog/ProductCatalog.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to shop catalog" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+      </a>
+      <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Product Details</span>
+      <button id="open-cart-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open shopping cart" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+        <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-5 h-5 px-gutter-xs rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm tabular-nums">
+          <span data-design-text-token="mono-sm">2</span>
+        </span>
+      </button>
+    </header>
+
+    <!-- Main Detail Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-28 flex flex-col gap-gutter-lg">
+
+      <!-- Product Gallery -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="relative aspect-square w-full rounded-lg bg-light-surface-container border border-light-outline-variant overflow-hidden">
+          <img id="main-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDSY-CBWVSDH27KZsz6ClMtQvEdtAHKAfhpmSsnelecMHWNfoRW-VWpy5KNCxdd6LDCnpxL1Mnmu5iTFgnNpMjsq2fCxkuNyf3JalNRqVdwcbOWgPhf8ucIjpLxVU7F2-mL3iNc6RTczmLl23T_aUlPT7_uOMGRSSCY5JMHAWY9VH4BfMalaNiEaSv0mGUD2qp6ew1Hb6owMTJEiY4mA0fz-EBnNaROfUqpT4UapnmAAfEcYA" alt="S26 Brushless Foldable Dual Lens Drone" class="w-full h-full object-cover" data-stitch-original-src="55e6a08d0ab1d3d3===../../images/s26_drone.jpg">
+          <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="absolute top-3 left-3 inline-flex items-center rounded-sm bg-success text-on-success px-gutter-sm py-gutter-xs font-body text-label-sm">
+            <span data-design-text-token="label-sm">In Stock</span>
+          </span>
+        </div>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" data-img="../../images/s26_drone.jpg" class="thumb-btn aspect-video rounded bg-light-surface-container border-2 border-light-primary overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSY-CBWVSDH27KZsz6ClMtQvEdtAHKAfhpmSsnelecMHWNfoRW-VWpy5KNCxdd6LDCnpxL1Mnmu5iTFgnNpMjsq2fCxkuNyf3JalNRqVdwcbOWgPhf8ucIjpLxVU7F2-mL3iNc6RTczmLl23T_aUlPT7_uOMGRSSCY5JMHAWY9VH4BfMalaNiEaSv0mGUD2qp6ew1Hb6owMTJEiY4mA0fz-EBnNaROfUqpT4UapnmAAfEcYA" alt="S26 Drone front view" class="w-full h-full object-cover" data-stitch-original-src="55e6a08d0ab1d3d3===../../images/s26_drone.jpg">
+          </button>
+          <button type="button" data-img="../../images/e88_drone.jpg" class="thumb-btn aspect-video rounded bg-light-surface-container border border-light-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxBKwLLRARx2zm8mTMRL5ZEH3Oz_5qzdOf4bjSOR_7MjeI9l30vo-UscUbTqY5Asd8pJyZ_DDccpR6d6pXDu-27qOS1XkpJ6ATJQ0qGA8_tiGJet9yRGg91wAQHsIgw4WUQL9JGy9_wwOj8zETez09HM5J_UVenhMSWwrA_S7JafKanF3Wy30BilPFEiLkChf7M1x6sViIA3tj9Gysoklz6UYdDMjblFojAFTZTQoxh9oL3w" alt="Foldable drone comparison" class="w-full h-full object-cover" data-stitch-original-src="42144eff561d5c9c===../../images/e88_drone.jpg">
+          </button>
+          <button type="button" data-img="../../images/tripod_3110.jpg" class="thumb-btn aspect-video rounded bg-light-surface-container border border-light-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7RaOYvjymNuwQrJF7O8ls3u_GILAdwCWs4S-c6H0nI5uPqhWyrNhM1UrLEk_PGpQF0DB-wlnfREGlhGpZc0sntMTHzMFKXt8M3_cKarRbb82Q4wAdiovNtDqLVlWd7m5XzF3HbpX7eKt-tR5hyL1VSSSuK54MhzMhPFVwzeBQuXD_RsvXkAVKWtHO_nd5_QniqiC98LLCgvWLOajixzt33jE_T7C412yqF7n7yaY-M4bLiulX" alt="Compatible 3110 tripod stand" class="w-full h-full object-cover" data-stitch-original-src="56e2852197806d36===../../images/tripod_3110.jpg">
+          </button>
+        </div>
+      </section>
+
+      <!-- Title, Rating & Price -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span class="font-body text-label-sm text-on-orange-tint" data-design-text-token="label-sm">DRONES • GADGETXP</span>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-body-md text-brand-orange" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">4.9 (142)</span>
+          </div>
+        </div>
+        <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">S26 Brushless Dual-Lens Drone</h1>
+        <div class="flex items-baseline gap-gutter-sm">
+          <span id="detail-price" class="font-mono text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">₹1,000</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Brushless foldable dual-lens aerial drone with optical flow hover, 1080P HD camera, and obstacle avoidance. Ready to fly straight out of the case.
+        </p>
+      </section>
+
+      <!-- Bundle / Edition Selector -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Choose Edition</span>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" data-edition="S26 Brushless Drone (Standard)" data-price="1000" aria-pressed="true" class="edition-btn rounded-md bg-light-secondary text-light-on-secondary p-gutter-md flex flex-col items-start gap-gutter-xs text-left">
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Standard Kit</span>
+            <span data-price-item="S26 Brushless Drone (Standard)" class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">₹1,000</span>
+          </button>
+          <button type="button" data-edition="S26 Brushless Drone (Dual Battery)" data-price="1000" aria-pressed="false" class="edition-btn rounded-md bg-light-surface-container text-light-on-surface border border-light-outline-variant p-gutter-md flex flex-col items-start gap-gutter-xs text-left">
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Dual Battery</span>
+            <span data-price-item="S26 Brushless Drone (Dual Battery)" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">₹1,000</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Key Specs 2x2 Grid -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Key Specs</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="rounded-md bg-light-surface-container border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-orange-deep" aria-hidden="true">videocam</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Camera</span>
+            <span class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">Dual Lens HD</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-orange-deep" aria-hidden="true">battery_charging_full</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Flight Time</span>
+            <span class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">20 mins</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-orange-deep" aria-hidden="true">speed</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Motors</span>
+            <span class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">Brushless</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-orange-deep" aria-hidden="true">verified_user</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Warranty</span>
+            <span class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">1 Year</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Complete Your Setup -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Pair With</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <a href="../product-catalog/ProductCatalog.html?cat=chargers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm hover:bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCp9vlseYTR70IM_fmB5dg4yyIDwhvbLt-sA36zt6v1nyLslYjiM8sX-xiYfv42SFMkuVnFTJ3yiqkoNHq3-mxICj-QdjrOfkcv1Nj3SkILSUM4E3E3lVgctHYTeKkTs7uOs5Fd3yF0wLeNdo6yhYXyWEqDUiJrUqhuo7bBG299teIigixJw9vh-vgT50QdmLCMBmyWwOq991LkSOYAIon_ZcHT4amQ8HdVqK-krObPCbP1zLYttgQ5vQ" alt="Smart BT Car Charger" class="w-12 h-12 rounded object-cover shrink-0" data-stitch-original-src="4eea361a20f427bc===../../images/bt_car_charger.jpg">
+            <div class="flex flex-col">
+              <span class="font-body text-label-sm text-light-on-surface" data-design-text-token="label-sm">BT Car Charger</span>
+              <span data-price-item="Smart BT Car Charger" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">₹1,000</span>
+            </div>
+          </a>
+          <a href="../product-catalog/ProductCatalog.html?cat=tripods" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm hover:bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7RaOYvjymNuwQrJF7O8ls3u_GILAdwCWs4S-c6H0nI5uPqhWyrNhM1UrLEk_PGpQF0DB-wlnfREGlhGpZc0sntMTHzMFKXt8M3_cKarRbb82Q4wAdiovNtDqLVlWd7m5XzF3HbpX7eKt-tR5hyL1VSSSuK54MhzMhPFVwzeBQuXD_RsvXkAVKWtHO_nd5_QniqiC98LLCgvWLOajixzt33jE_T7C412yqF7n7yaY-M4bLiulX" alt="3110 Tripod Stand" class="w-12 h-12 rounded object-cover shrink-0" data-stitch-original-src="56e2852197806d36===../../images/tripod_3110.jpg">
+            <div class="flex flex-col">
+              <span class="font-body text-label-sm text-light-on-surface" data-design-text-token="label-sm">3110 Tripod</span>
+              <span data-price-item="3110 Tripod Stand" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">₹1,000</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Sticky Dual-Action Footer (Cart + WhatsApp) -->
+    <footer class="sticky bottom-0 z-30 bg-light-surface border-t border-light-outline-variant px-page-margin py-gutter-md grid grid-cols-2 gap-gutter-sm">
+      <button id="detail-add-cart" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-xs rounded bg-light-primary text-light-on-primary py-gutter-md px-gutter-md font-body text-label-lg hover:bg-orange-tint">
+        <span data-design-text-token="label-lg">Add to cart</span>
+      </button>
+      <button id="detail-whatsapp-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs rounded bg-success text-on-success py-gutter-md px-gutter-md font-body text-label-lg hover:opacity-90">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+        <span data-design-text-token="label-lg">WhatsApp</span>
+      </button>
+    </footer>
+
+    <!-- Slide-up Cart Drawer -->
+    <div id="cart-drawer" hidden class="fixed inset-0 z-50 flex items-end justify-center bg-brand-black/60">
+      <div class="w-full max-w-[390px] rounded-t-xl bg-light-surface p-gutter-lg flex flex-col gap-gutter-md border-t border-light-outline-variant">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Your Cart</h2>
+          <button id="close-cart-btn" type="button" aria-label="Close cart" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div id="cart-items-list" class="flex flex-col gap-gutter-sm max-h-60 overflow-y-auto"></div>
+        <div class="border-t border-light-outline-variant pt-gutter-md flex items-center justify-between">
+          <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Subtotal</span>
+          <span id="cart-subtotal" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">$0.00</span>
+        </div>
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <button id="checkout-btn" type="button" class="w-full rounded bg-light-primary text-light-on-primary py-gutter-md font-body text-label-lg" data-design-text-token="label-lg">Proceed to checkout</button>
+          <button id="drawer-whatsapp-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded bg-success text-on-success py-gutter-md font-body text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Order cart on WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function() {
+      // === EDIT PRODUCT PRICES HERE (INR) ===
+      const PRODUCT_PRICES = {
+        'S26 Brushless Drone (Standard)': 1000,
+        'S26 Brushless Drone (Dual Battery)': 1000,
+        'Smart BT Car Charger': 1000,
+        '3110 Tripod Stand': 1000
+      };
+
+      function formatINR(amount) {
+        return '₹' + Number(amount).toLocaleString('en-IN');
+      }
+
+      document.querySelectorAll('[data-price-item]').forEach(el => {
+        const item = el.dataset.priceItem;
+        if (PRODUCT_PRICES[item] != null) el.textContent = formatINR(PRODUCT_PRICES[item]);
+      });
+      document.querySelectorAll('.edition-btn').forEach(btn => {
+        const edition = btn.dataset.edition;
+        if (PRODUCT_PRICES[edition] != null) btn.dataset.price = String(PRODUCT_PRICES[edition]);
+      });
+
+      const defaultCart = [
+        { name: 'S26 Brushless Drone', price: 1000, qty: 1 },
+        { name: 'X9 Handheld Console', price: 1000, qty: 1 }
+      ];
+      function loadCart() {
+        try {
+          const saved = localStorage.getItem('gadgetxp_cart_inr');
+          return saved ? JSON.parse(saved) : defaultCart;
+        } catch (e) { return defaultCart; }
+      }
+      function saveCart(c) {
+        try { localStorage.setItem('gadgetxp_cart_inr', JSON.stringify(c)); } catch (e) {}
+      }
+      let cart = loadCart();
+      let selectedEdition = 'S26 Brushless Drone (Standard)';
+      let selectedPrice = PRODUCT_PRICES[selectedEdition] ?? 1000;
+
+      const badge = document.getElementById('cart-count-badge');
+      const drawer = document.getElementById('cart-drawer');
+      const itemsList = document.getElementById('cart-items-list');
+      const subtotalEl = document.getElementById('cart-subtotal');
+      const mainImg = document.getElementById('main-product-img');
+      const detailPrice = document.getElementById('detail-price');
+      detailPrice.textContent = formatINR(selectedPrice);
+
+      document.querySelectorAll('.thumb-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          mainImg.src = btn.dataset.img;
+          document.querySelectorAll('.thumb-btn').forEach(b => {
+            b.classList.remove('border-2', 'border-light-primary');
+            b.classList.add('border', 'border-light-outline-variant');
+          });
+          btn.classList.remove('border', 'border-light-outline-variant');
+          btn.classList.add('border-2', 'border-light-primary');
+        });
+      });
+
+      document.querySelectorAll('.edition-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedEdition = btn.dataset.edition;
+          selectedPrice = parseFloat(btn.dataset.price);
+          detailPrice.textContent = formatINR(selectedPrice);
+          document.querySelectorAll('.edition-btn').forEach(b => {
+            const active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.className = active
+              ? 'edition-btn rounded-md bg-light-secondary text-light-on-secondary p-gutter-md flex flex-col items-start gap-gutter-xs text-left'
+              : 'edition-btn rounded-md bg-light-surface-container text-light-on-surface border border-light-outline-variant p-gutter-md flex flex-col items-start gap-gutter-xs text-left';
+          });
+        });
+      });
+
+      function renderCart() {
+        const count = cart.reduce((sum, i) => sum + i.qty, 0);
+        badge.querySelector('span').textContent = count;
+        badge.hidden = count === 0;
+        const total = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+        subtotalEl.textContent = formatINR(total);
+        itemsList.innerHTML = cart.map((item, idx) => `
+          <div class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded bg-light-surface-container">
+            <div class="flex flex-col">
+              <span class="font-body text-label-lg text-light-on-surface">${item.name}</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${formatINR(item.price)} x ${item.qty}</span>
+            </div>
+            <button type="button" data-remove="${idx}" class="text-label-sm font-body text-error px-gutter-sm py-gutter-xs">Remove</button>
+          </div>
+        `).join('') || '<p class="text-body-md text-light-on-surface-variant">Your cart is empty.</p>';
+
+        itemsList.querySelectorAll('[data-remove]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            cart.splice(Number(btn.dataset.remove), 1);
+            saveCart(cart);
+            renderCart();
+          });
+        });
+      }
+
+      document.getElementById('detail-add-cart').addEventListener('click', function() {
+        const existing = cart.find(i => i.name === selectedEdition);
+        if (existing) existing.qty += 1;
+        else cart.push({ name: selectedEdition, price: selectedPrice, qty: 1 });
+        saveCart(cart);
+        renderCart();
+        const label = this.querySelector('span');
+        label.textContent = 'Added!';
+        setTimeout(() => { label.textContent = 'Add to cart'; }, 900);
+      });
+
+      function openWhatsApp(msg) {
+        window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+      }
+
+      document.getElementById('open-cart-btn').addEventListener('click', () => { drawer.hidden = false; });
+      document.getElementById('close-cart-btn').addEventListener('click', () => { drawer.hidden = true; });
+      document.getElementById('detail-whatsapp-btn').addEventListener('click', () => {
+        openWhatsApp(`Hi GadgetXP! I want to order ${selectedEdition} (${formatINR(selectedPrice)}).`);
+      });
+      document.getElementById('drawer-whatsapp-btn').addEventListener('click', () => {
+        const lines = cart.map(i => `${i.qty}x ${i.name} (${formatINR(i.price * i.qty)})`).join(', ');
+        openWhatsApp(`Hi GadgetXP! I'd like to order: ${lines || 'Gadgets'}`);
+      });
+      document.getElementById('checkout-btn').addEventListener('click', () => {
+        alert('Checkout ready! Connect your payment gateway (Razorpay / UPI / Stripe) to accept online payments.');
+      });
+
+      renderCart();
+    })();
+  </script>
+
+
+</body></html>

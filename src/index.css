@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #FF6A00;
+  --color-on-brand-orange: #111111;
+  --color-brand-black: #111111;
+  --color-on-brand-black: #FFFFFF;
+  --color-brand-white: #FFFFFF;
+  --color-orange-tint: #FFEDE6;
+  --color-on-orange-tint: #571F00;
+  --color-orange-deep: #C95200;
+  --color-on-orange-deep: #060606;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-light-primary: #FF6A00;
+  --color-light-on-primary: #111111;
+  --color-light-secondary: #111111;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-surface: #FFFFFF;
+  --color-light-on-surface: #111111;
+  --color-light-surface-container-low: #FFFBFB;
+  --color-light-surface-container: #F3F0EF;
+  --color-light-surface-container-high: #E5E2E1;
+  --color-light-on-surface-variant: #474646;
+  --color-light-outline: #787776;
+  --color-light-outline-variant: #C8C6C5;
+
+  --font-display: "Alatsi", sans-serif;
+  --font-headline: "Alatsi", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-light-on-surface);
+    background-color: var(--color-light-surface-container);
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

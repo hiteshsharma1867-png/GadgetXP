@@ -1,0 +1,6 @@
+{
+  "name": "GadgetXP",
+  "description": "Smart gadgets storefront featuring pocket drones, gaming consoles, GaN chargers, study lamps, tripods, and instant WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
