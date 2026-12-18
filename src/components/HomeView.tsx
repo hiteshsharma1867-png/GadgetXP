@@ -97,11 +97,11 @@ export function HomeView({
           </div>
         </div>
 
-        <div className="lg:col-span-6 relative aspect-video lg:aspect-auto lg:min-h-[380px] bg-light-surface-container-high overflow-hidden order-first lg:order-last">
+        <div className="lg:col-span-6 relative aspect-video lg:aspect-auto lg:h-[380px] xl:h-[420px] bg-light-surface-container-high overflow-hidden order-first lg:order-last">
           <ProductImage
             src={HERO_IMAGE_URL}
             alt="Foldable 4K drone, smartphone, and fast charger on a studio desk"
-            className="w-full h-full object-cover"
+          className="w-full h-full object-cover object-center"
           />
         </div>
       </section>
